@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "QuietGridFrame",
+  "type": "object",
+  "required": ["ts", "node_id", "stage", "v_rms"],
+  "properties": {
+    "ts": { "type": "string" },
+    "node_id": { "type": "string" },
+    "stage": { "type": "string" },
+    "v_rms": { "type": "number" },
+    "i_rms": { "type": "number" },
+    "emi_dbuv": { "type": "number" },
+    "temp_c": { "type": "number" }
+  }
+}
